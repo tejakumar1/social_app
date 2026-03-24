@@ -1,0 +1,40 @@
+name: Social_app
+description:  App with Social Feed & Biometric Login
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # 🔥 UI + Network
+  http: ^1.2.1
+
+  # 🔥 Media
+  image_picker: ^1.0.7
+  audioplayers: ^5.2.1
+
+  # 🔥 BIOMETRIC (IMPORTANT)
+  local_auth: ^2.1.6
+
+  # 🔥 SECURE STORAGE (IMPORTANT)
+  flutter_secure_storage: ^9.0.0
+
+  # 🔥 UI HELPERS
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
